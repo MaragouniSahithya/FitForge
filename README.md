@@ -215,12 +215,6 @@ VITE_API_URL=https://your-backend.onrender.com
 
 ---
 
-## Screenshots
-
-> Coming soon
-
----
-
 ## License
 
 MIT — feel free to use and modify.
